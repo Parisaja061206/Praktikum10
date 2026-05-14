@@ -1,0 +1,1 @@
+$("#judul").css("color", "blue");
